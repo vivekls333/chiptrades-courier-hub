@@ -1,0 +1,12 @@
+export { default as DashboardView } from './DashboardView';
+export { default as OrdersView } from './OrdersView';
+export { default as OrderDetailView } from './OrderDetailView';
+export { default as RateCompareView } from './RateCompareView';
+export { default as TrackingView } from './TrackingView';
+export { default as RemittanceView } from './RemittanceView';
+export { default as NotifFlowView } from './NotifFlowView';
+export { default as NotifLogView } from './NotifLogView';
+export { default as AnalyticsView } from './AnalyticsView';
+export { default as StatusMasterView } from './StatusMasterView';
+export { default as PresetsView } from './PresetsView';
+export { default as AlertsView } from './AlertsView';

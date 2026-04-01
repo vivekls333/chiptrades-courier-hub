@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+/* Custom theme variables */
+@theme {
+  --color-brand-purple: #8919FA;
+  --color-brand-light: #F3E8FF;
+
+  --color-courier-xpressbees: #F59E0B;
+  --color-courier-delhivery: #3B82F6;
+  --color-courier-ecom: #10B981;
+  --color-courier-shiprocket: #8224e3;
+  --color-courier-bluedart: #EF4444;
+
+  --color-status-healthy: #3caf02;
+  --color-status-moderate: #F59E0B;
+  --color-status-risk: #b20000;
+
+  --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Base styles */
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
